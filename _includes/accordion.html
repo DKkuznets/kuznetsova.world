@@ -1,0 +1,7 @@
+{% assign key = include.title_key | default: 'title' %}
+{% for item in include.items %}
+<details class="accordion">
+  <summary>{{ item[key] }}</summary>
+  <div class="prose">{{ item.text | markdownify }}</div>
+</details>
+{% endfor %}

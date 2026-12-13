@@ -1,0 +1,21 @@
+{% assign f = site.data.research.feedback %}
+<section id="feedback" class="alt">
+  <div class="wrap">
+    <h2 class="center">{{ f.title }}</h2>
+    <div class="grid grid-2 testimonials">
+      {% for item in f.items %}
+      <figure class="testimonial">
+        <blockquote>{{ item.quote | markdownify }}</blockquote>
+        <figcaption>
+          <img src="{{ item.photo }}" alt="" loading="lazy">
+          <div>
+            <strong>{{ item.name }}</strong>
+            <span>{{ item.role }}</span>
+            {% if item.link %}<a class="testimonial-link" href="{{ item.link }}">{{ item.link | remove: 'https://' | remove: 'www.' | truncate: 40 }}</a>{% endif %}
+          </div>
+        </figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>

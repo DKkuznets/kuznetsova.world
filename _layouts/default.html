@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.title %}{% assign full_title = page.title | append: ' — ' | append: site.data.contacts.name %}{% else %}{% assign full_title = site.title %}{% endif %}
+{% assign desc = page.description | default: page.lead | default: site.description | strip_html | strip_newlines %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ desc }}">
+<meta property="og:title" content="{{ full_title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:image" content="{{ page.image | default: 'img/hero.jpg' }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+{% include header.html %}
+{{ content }}
+{% include cta-contacts.html %}
+<footer class="site-footer"><div class="wrap">© {{ site.data.contacts.name }}</div></footer>
+<script>
+  // mobile menu
+  var t = document.querySelector('.menu-toggle');
+  t.addEventListener('click', function () { t.setAttribute('aria-expanded', document.body.classList.toggle('menu-open')); });
+  document.querySelectorAll('.site-nav a').forEach(function (a) { a.addEventListener('click', function () { document.body.classList.remove('menu-open'); }); });
+  // external links open in a new tab
+  document.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
+</script>
+</body>
+</html>

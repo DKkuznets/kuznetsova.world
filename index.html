@@ -1,0 +1,60 @@
+---
+# Home page. Texts live in _data/home.yml, case cards come from _cases/*.md
+---
+{% assign h = site.data.home %}
+{% include hero.html title=h.hero.title subtitle=h.hero.subtitle %}
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <img class="about-photo" src="{{ h.about.photo }}" alt="{{ site.data.contacts.name }}" loading="lazy">
+    <div>
+      <h2>{{ h.about.title }}</h2>
+      {{ h.about.text | markdownify }}
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services alt">
+  <div class="wrap">
+    <h2 class="center">{{ h.services.title }}</h2>
+    <p class="lead center">{% include md-inline.html text=h.services.intro %}</p>
+    <div class="grid grid-3">
+      {% for s in h.services.items %}
+      <div class="service">
+        <span class="check">{% include icons/check.svg %}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{% include md-inline.html text=s.text %}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="cases">
+  <div class="wrap">
+    <h2 class="center">{{ h.cases.title }}</h2>
+    <p class="lead center">{% include md-inline.html text=h.cases.intro %}</p>
+    <div class="grid grid-cases">
+      {% assign cases = site.cases | sort: 'order' %}
+      {% for c in cases %}
+      <a class="case-card" href="{{ c.url | remove_first: '/' }}">
+        <div class="case-card-bg" style="background-image:url('{{ c.card.image }}')"></div>
+        <div class="case-card-body">
+          <h3>{{ c.card.title }}</h3>
+          <p>{{ c.card.text }}</p>
+          <span class="more">Read the case →</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="center btn-row"><a class="btn btn-outline" href="{{ site.data.contacts.cv }}">Download my CV</a></div>
+  </div>
+</section>
+
+<section id="approach" class="approach alt">
+  <div class="wrap">
+    <h2 class="center">{{ h.approach.title }}</h2>
+    <p class="lead center">{% include md-inline.html text=h.approach.intro %}</p>
+  </div>
+  {% include icon-grid.html items=h.approach.items columns=3 class="focus" %}
+</section>

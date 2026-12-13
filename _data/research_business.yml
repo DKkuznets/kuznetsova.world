@@ -1,0 +1,77 @@
+# research.html — PhD research page for businesses
+# Text fields are Markdown.
+
+offer:
+  title: My offer
+  text: |-
+    Hi, my name is Daria, and I invite businesses and organizations to support my research and benefit from it.
+
+    Together, we can identify your organization's knowledge gaps in biodiversity management. I will incorporate your specific research needs and objectives into my PhD plan and provide you with analyses and science-backed solutions to enhance your company's management of nature-related risks.
+
+    At Oxford, I will have access to cutting-edge academic resources and the support of world-class biodiversity scientists specializing in corporate biodiversity management. You can be assured of receiving deliverables of the highest quality. Learn more about [research supervision](#supervision).
+
+    Below are a few examples of research focuses that we can explore together:
+  items:
+    - title: Supply chain management analysis
+      text: |-
+        Examination of your organization's supply chain management in respect to biodiversity considerations
+      icon: img/focus-supply-chain.svg
+    - title: Supply chains initiatives impact assessment
+      text: |-
+        Evaluation of the effectiveness of your organization's biodiversity supply chain initiatives, aiming to quantify their positive impact.
+      icon: img/focus-impact.svg
+    - title: Biodiversity footprint assessment
+      text: |-
+        Analysis of your organization's environmental footprint, specifically focusing on biodiversity.
+      icon: img/focus-footprint.svg
+    - title: Benchmarking of risk management strategies
+      text: |-
+        Comparative analysis of existing biodiversity risk management strategies within your industry, providing insights for strategic decision-making.
+      icon: img/focus-benchmarking.svg
+benefits:
+  title: Your benefits
+  text: |-
+    The global corporate compliance landscape is changing rapidly, with nature and biodiversity topics at the forefront of the ESG agenda.
+
+    As new data on the global economy's impacts and dependencies on nature emerges, biodiversity risks are increasingly recognized as material for businesses. This shift has led to growing stakeholder concerns regarding nature and biodiversity, new legal requirements, and heightened investor scrutiny.
+
+    Analyzing your company's and your suppliers' impacts and dependencies on nature can yield the following business benefits:
+  items:
+    - title: Manage legal risks
+      text: |-
+        Two upcoming EU laws will require companies to conduct extensive nature risk due diligence on their supply chains. The EU Deforestation Regulation (EUDR) will take effect on December 30, 2024, while the Corporate Sustainability Due Diligence Directive (CSDDD) will apply to the first cohort of EU companies starting in July 2027.
+
+        Similarly, the UK’s Environment Act 2021 mandates companies to assess and mitigate environmental risks, including biodiversity loss, with additional legislation addressing nature risks in supply chains expected soon.
+    - title: Prepare for enhanced biodiversity reporting
+      text: |-
+        The Global Biodiversity Framework's Target 15 requires corporations and financial institutions to monitor, assess, and disclose their risks, dependencies, and impacts on nature.
+
+        The Corporate Sustainability Reporting Directive (CSRD) in the European Union mandates large companies to report on their environmental impacts, including biodiversity.
+
+        The major nature reporting framework, the TNFD Recommendations, includes disclosures on nature-related dependencies, impacts, risks, and opportunities, as well as processes for identifying, assessing, and prioritizing these factors in an organization's value chains. By August 2024, over 400 companies worldwide have committed to start making disclosures aligned with the TNFD Recommendations.
+    - title: Build a compelling ESG case
+      text: |-
+        Collaborating with a leading university like Oxford on biodiversity research can significantly boost your company's image as a socially responsible brand, building trust among various stakeholder groups. The methods used and deliverables provided as a result of this research partnership can be presented as best practices in corporate nature management. Improved understanding of your supply chain can protect against reputational damage from negative environmental impacts.
+    - title: Attract investment
+      text: |-
+        Investors are becoming more aware of the financial risks associated with biodiversity loss, such as supply chain disruptions and regulatory penalties. Companies that actively manage their biodiversity impacts can mitigate these risks, making them more appealing to investors.
+
+        Finance for biodiversity pledge connects 170 financial institutions representing over 22 trillion euro in assets committed to protecting nature through their investments. Companies that can demonstrate their contributions to biodiversity will have competitive advantage to secure this funding.
+rationale:
+  title: Research rationale
+  intro: Click on the subheadings below to learn more
+expertise:
+  title: My expertise
+  intro: |-
+    I am well-equipped for conducting the research on the business-biodiversity interface.<br>My relevant experience includes
+  photo: img/daria-research.jpg
+  items:
+    - title: Over 7 years in ESG and sustainability field.
+      text: |-
+        Throughout these years I’ve recieved diverse experience working with international NGO, academia and business.
+    - title: Experience in sustainable supply chain management and corporate biodiversity conservation.
+      text: |-
+        I co-authored biodiversity action plan for a global oil and gas industry leader and crafted sustainable supply chain internal policy and documentation for an ITC company.
+    - title: Strong academic skills.
+      text: |-
+        I hold an MSc in conservation from UCL and co-authored 4 papers for peer-reviewed journals. I also was privileged to contribute to the IPBES Regional Assessment Report for Europe and Central Asia.

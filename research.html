@@ -1,0 +1,48 @@
+---
+# PhD research page for businesses.
+# Texts: _data/research_business.yml + shared blocks in _data/research.yml
+home: research.html
+nav:
+  - { title: My offer, url: "#offer" }
+  - { title: Research rationale, url: "#rationale" }
+  - { title: Supervision, url: "#supervision" }
+  - { title: My expertise, url: "#expertise" }
+  - { title: Feedback, url: "#feedback" }
+  - { title: Contacts, url: "#contacts" }
+title: "Support a PhD research at Oxford: Biodiversity risks in the supply chains"
+description: Biodiversity risks in the supply chains — mitigation approaches and biodiversity outcomes. A PhD research at Oxford Biology Department.
+---
+{% assign r = site.data.research %}{% assign b = site.data.research_business %}
+{% include hero.html eyebrow=r.hero.eyebrow title=r.hero.title small=true button_text="My offer" button_url="#offer" %}
+
+<section id="offer">
+  <div class="wrap narrow">
+    <h2>{{ b.offer.title }}</h2>
+    <div class="prose">{{ b.offer.text | markdownify }}</div>
+  </div>
+  {% include icon-grid.html items=b.offer.items columns=4 class="focus" %}
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <h2>{{ b.benefits.title }}</h2>
+    <div class="prose">{{ b.benefits.text | markdownify }}</div>
+  </div>
+  <div class="wrap grid grid-2 benefits">
+    {% for item in b.benefits.items %}
+    <div class="benefit"><h3>{{ item.title }}</h3>{{ item.text | markdownify }}</div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="rationale">
+  <div class="wrap narrow">
+    <h2>{{ b.rationale.title }}</h2>
+    <p class="lead">{{ b.rationale.intro }}</p>
+    {% include accordion.html items=r.rationale %}
+  </div>
+</section>
+
+{% include supervision.html %}
+{% include expertise.html data=b.expertise %}
+{% include feedback.html %}

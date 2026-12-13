@@ -1,0 +1,102 @@
+# Blocks shared by the PhD research pages: research.html (for business) and ngo.html (for charities)
+# Text fields are Markdown.
+
+hero:
+  eyebrow: Support a PhD research at Oxford Biology Department
+  title: "Biodiversity risks in the supply chains: mitigation approaches and biodiversity outcomes"
+  image: img/hero.jpg
+rationale:
+  - title: "Why biodiversity loss is important for everyone?"
+    title_ngo: "Why biodiversity loss is critical for everyone?"
+    text: |-
+      ### We are in the middle of sixth mass extinction
+
+      Biodiversity worldwide is vanishing – in the last 50 years global wildlife populations [declined](https://livingplanet.panda.org/en-US/) on average by 69% (Figure 1).
+
+      The major direct driver of biodiversity loss is land use change, rooted in financial, economic and social systems that do not prioritize nature and its services.
+
+      ![Figure 1](img/figure-1.png)
+
+      ### Biodiversity loss is a threat to global wellbeing
+
+      Biodiversity decline leads to the loss of vital ecosystem goods and services, such as crops pollination, water purification, CO2 sequestration and others.
+
+      Disruption of these and other ecosystem goods and services has implications for economic and financial stability. Bodiversity loss and ecosystem collapse have been repeatedly [recognized](https://www.weforum.org/publications/global-risks-report-2024/) by the World Economic Forum amongst the most severe global risks that humanity might face in the ten year horizon.
+  - title: "Why study biodiversity management in the supply chains?"
+    title_ngo: "Why study biodiversity management in the supply chains?"
+    text: |-
+      ### Sustainable supply chain management is important, but remains an issue for corporations
+
+      - Most of the biodiversity impacts caused by business, and dependencies from nature are hidden in the supply chains.
+      - Despite common understanding that biodiversity risks need to be tackled through supply chains interventions, sustainable supply chain management remains an issue due to its complexity and lack of traceability.
+
+      ### Existing biodiversity supply chain interventions are not sufficient and poorly understood
+
+      - Companies are implementing supply chain practices, such as supplier codes of conduct with biodiversity requirements or certification of supplies, but most of these practices focus on harm reduction, and rarely – on enhancing biodiversity.
+      - Biodiversity outcomes of supply chain practices remain unknown. Supply chain management for mitigating biodiversity risks is poorly understood, while improving understanding has great potential for positive change.
+  - title: "Why biodiversity risk is material for business?"
+    title_ngo: "Why business is interested in addressing biodiversity risks?"
+    text: |-
+      ### Destroying natural capital means putting business capital at risk
+
+      - According to the [report](https://www.weforum.org/press/2020/01/half-of-world-s-gdp-moderately-or-highly-dependent-on-nature-says-new-report/) by the World Economic Forum, disruption of ecosystem goods and services may impair economic and financial stability, as more than half of the world GDP is moderately or highly dependent on nature and its services. Dependancy on nature varies between different industries and sectors (see Figure 2).
+
+      - The [research](https://www.eci.ox.ac.uk/sites/default/files/2023-12/INCAF-MacroCriticality_of_Nature-December2023.pdf) by Oxford University shows that the cost of biodiversity loss and ecosystem damage for the global economy could exceed $5 trillion.
+
+      ![Figure 2](img/figure-2.png)
+
+      ### The growing stakeholder awareness on nature loss is putting pressure on corporations
+
+      - Investor concern on nature and biodiversity risks is increasing. [Finance for biodiversity pledge](https://www.financeforbiodiversity.org/about-the-pledge/)connects 170 financial institutions representing over 22 trillion euro in assets committed to protecting nature through their investments.
+      - Target 15 of the Global biodiversity framework is aimed at encouraging corporations and financial institutions to monitor, assess, and disclose their risks, dependencies and impacts on nature. The recent launch of TNFD is expected to galvanize reporting on nature-related risks
+supervision:
+  title: Supervision
+  text: |-
+    The research will take place at Oxford Biology Department in collaboration with Oxford Nature Positive Hub – a think tank aimed at supporting Nature Positive transformation across society.
+
+    The research will be supervised by the two world class biodiversity scientists – [Professor EJ Milner-Gulland](https://www.ox.ac.uk/news-and-events/find-an-expert/professor-ej-milner-gulland) and [Dr. Joseph Bull](https://www.biology.ox.ac.uk/people/joseph-bull). Professor Milner-Gulland and Dr. Bull are championing research on Nature positive agenda at Oxford University. Their recent work includes calculating biodiversity footprint of Oxford University, launching the 'Four Steps for the Earth' framework for tackling global biodiversity loss, and proposing guidance for operationalizing nature positive transformation for business.
+  people:
+    - name: Professor Dame EJ Milner-Gulland
+      role: |-
+        Tasso Leventis Professor of Biodiversity in the Department of Biology at the University of Oxford
+      photo: img/ej-milner-gulland.jpg
+    - name: Dr. Joseph Bull
+      role: |-
+        Associate Professor in Climate Change Biology in the Department of Biology at the University of Oxford
+      photo: img/joseph-bull.jpg
+feedback:
+  title: Feedback
+  items:
+    - name: Dr. Joseph Bull
+      role: Associate Professor, University of Oxford
+      link: "https://www.biology.ox.ac.uk/people/joseph-bull"
+      photo: img/joseph-bull.jpg
+      quote: |-
+        Daria is proactive, effective, and clearly highly motivated. Her ideas are excellent, and the research projects she has proposed are well thought through and robust; she has all the making of an excellent independent researcher. Daria clearly has a wealth of varied experience as both a business ESG consultant and in academia, and it shows. Furthermore, she has been a pleasure to engage with through the Oxford application process.
+    - name: Kseniya Lopatkina
+      role: "Head of Sustainability & ESG, Sustainability in Practice"
+      link: "https://www.linkedin.com/in/kseniya-lopatkina-24458150/"
+      photo: img/kseniya-lopatkina.jpg
+      quote: |-
+        As the Head of Sustainability & ESG I have had supervised Daria's work for over two years. Daria specializes in advising clients on sustainability issues with focus on managing environmental impact and integrating best circular economy practices into corporate agendas.
+
+        Daria consistently demonstrates outstanding research and analytical skills across all her projects. She exhibits a thorough understanding of cutting-edge concepts, standards, and international best practices, tailoring them to meet our clients' needs, budgets, and circumstances.
+
+        It is always a professional and personal pleasure to work with Daria!
+    - name: Ksenia Kosogorova
+      role: ex-MTS ESG Center lead
+      photo: img/ksenia-kosogorova.jpg
+      quote: |-
+        Daria worked as the lead consultant on our sustainable electronics project, where she played an important role in addressing our company's focus on e-waste management.
+
+        I would especially note Daria’s proactive approach, as she identified potential obstacles early on and swiftly suggested solutions. This approach contributed to thorough project development and reduced time for implementing solutions into the business process. Throughout the project, Daria demonstrated a keen responsiveness to feedback, refining project deliverables to align with diverse stakeholder interests.
+
+        Daria's work ethic, cutting-edge expertise, and collaborative approach make her a great choice for any sustainability project, and I confidently recommend her as a reliable partner.
+    - name: Prof. Dr. Konstantin Gongalsky
+      role: Deputy head of Severtsov Institute of Ecology and Evolution
+      link: "https://scholar.google.ru/citations?user=xE3cbskAAAAJ&hl=ru"
+      photo: img/konstantin-gongalsky.jpg
+      quote: |-
+        Daria Kuznetsova was a valuable member of our team during a project for an oil and gas company. Her primary role involved authoring chapters for the corporate biodiversity action plan, integrating scientific and management elements. Additionally, she offered advice on incorporating sectoral best practices for effective biodiversity management.
+
+        Working with Daria was enjoyable because of her accurate timing, effective task execution, and careful material analysis. She is a fantastic team player, and I wish her luck on any upcoming endeavors.

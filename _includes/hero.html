@@ -1,0 +1,8 @@
+<section class="hero" style="background-image:url('{{ include.image | default: 'img/hero.jpg' }}')">
+  <div class="hero-inner wrap">
+    {% if include.eyebrow %}<p class="hero-eyebrow">{{ include.eyebrow }}</p>{% endif %}
+    <h1{% if include.small %} class="h1-sm"{% endif %}>{{ include.title }}</h1>
+    {% if include.subtitle %}<p>{{ include.subtitle }}</p>{% endif %}
+    {% if include.button_text %}<a class="btn btn-light" href="{{ include.button_url }}">{{ include.button_text }}</a>{% endif %}
+  </div>
+</section>

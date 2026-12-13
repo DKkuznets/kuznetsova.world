@@ -1,0 +1,61 @@
+# ngo.html — PhD research page for charities
+# Text fields are Markdown.
+
+support:
+  title: Support my work
+  text: |-
+    I invite charities to help me fund my work. Without your help I won't be able to conduct my research.<br>I have a strong case for support:
+  items:
+    - title: Relevant and urgent issue
+      text: |-
+        Biodiversity loss is a planetary emergency. Corporations share responsibility and possess resources to act on nature loss.
+      icon: img/ngo-urgent.svg
+    - title: Your investment will have an impact
+      text: |-
+        I possess all the necessary non-financial resources to achieve my research objectives, including extensive knowledge, experience in the field, and the support of world-leading biodiversity scientists. Your funding would truly make a significant impact on my work
+      icon: img/ngo-impact.svg
+    - title: Practice-oriented research
+      text: |-
+        The results of this work can be applied by companies, leading to more sustainable supply chains and positive outcomes for biodiversity.
+      icon: img/focus-supply-chain.svg
+    - title: Support emerging sustainability leader
+      text: |-
+        My career choices demonstrate my deep commitment to nature conservation, and my achievements showcase a blend of hard work, talent, and ambition. I aspire to make a meaningful impact in protecting our environment
+      icon: img/ngo-leader.svg
+about:
+  title: About the research
+  text: |-
+    This is an interdisciplinary research on the interface of biodiversity conservation and corporate management. It will explore biodiversity impacts and dependencies in the corporate supply chains and approaches to mitigate those risks.
+
+    **The goal of the research is to develop science-backed solutions for supply chain management to make global value chains more sustainable and biodiversity-friendly.**
+
+    The research aims to answer the following under-researched questions:
+
+    1. How are companies responding to biodiversity impacts and dependencies risks in their supply chains?
+    1. What are the most effective supply chain management approaches and initiatives and what are their biodiversity outcomes?
+    1. How can we measure biodiversity outcomes of supply chains interventions?
+  photos:
+    - img/research-1.jpg
+    - img/research-2.jpg
+    - img/research-3.jpg
+    - img/research-4.jpg
+  photo_credit: "Pictures downloaded from [freepik.com](https://www.freepik.com/)"
+  highlight: |-
+    With the Kunming-Montreal biodiversity framework in place, we need to accelerate our efforts for reaching nature-positive future. As most biodiversity impacts and dependencies appear in the supply chains, improving our understanding and management of corporate supply chain is essential to address biodiversity crisis .
+more_info:
+  title: More information and data
+  intro: Click on the subheading below to learn more
+expertise:
+  title: My expertise
+  intro: |-
+    I am well-equipped for conducting the research on the business-biodiversity interface.<br>My relevant experience includes:
+  photo: img/daria-research.jpg
+  items:
+    - title: Over 8 years in ESG and sustainability field.
+      text: Throughout these years I’ve worked with international NGO, academia and business.
+    - title: Experience in sustainable supply chain management and corporate biodiversity conservation.
+      text: |-
+        I co-authored biodiversity action plan for a global oil and gas industry leader and crafted sustainable supply chain internal policy and documentation for an ITC company.
+    - title: Strong academic skills.
+      text: |-
+        I hold an MSc in conservation from UCL and co-authored 4 papers for peer-reviewed journals. I also was privileged to contribute to the IPBES Regional Assessment Report for Europe and Central Asia.

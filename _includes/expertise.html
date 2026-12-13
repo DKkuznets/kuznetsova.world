@@ -1,0 +1,17 @@
+{% assign e = include.data %}
+<section id="expertise">
+  <div class="wrap about-grid">
+    <img class="about-photo round" src="{{ e.photo }}" alt="{{ site.data.contacts.name }}" loading="lazy">
+    <div>
+      <h2>{{ e.title }}</h2>
+      <p class="lead">{% include md-inline.html text=e.intro %}</p>
+      {% for item in e.items %}
+      <div class="expertise-item">
+        <span class="check">{% include icons/check.svg %}</span>
+        <div><h3>{{ item.title }}</h3><p>{% include md-inline.html text=item.text %}</p></div>
+      </div>
+      {% endfor %}
+      <div class="btn-row"><a class="btn btn-outline" href="{{ site.data.contacts.cv_research }}">Download my CV</a></div>
+    </div>
+  </div>
+</section>

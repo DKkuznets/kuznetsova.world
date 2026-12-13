@@ -1,0 +1,31 @@
+title: Daria Kuznetsova — Sustainability and biodiversity consultant and researcher
+description: Sustainability and nature manager and researcher. Biodiversity, circular economy, ESG strategy and impact assessment.
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  cases:
+    output: true
+    permalink: /:name.html   # keeps the old Tilda URLs: /case-bap etc.
+
+defaults:
+  - scope: { type: cases }
+    values: { layout: case }
+  - scope: { path: "" }
+    values: { layout: default }
+
+# Menu used on home and case pages (pages can override with `nav:` in front matter)
+home_nav:
+  - { title: About, url: "index.html#about" }
+  - { title: How I can help, url: "index.html#services" }
+  - { title: Case studies, url: "index.html#cases" }
+  - { title: My approach, url: "index.html#approach" }
+  - { title: Contacts, url: "#contacts" }
+
+cta_default: Get in touch to discuss potential collaboration. Contact me via contacts section or simply book a call using a button below.
+
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, .bundle]

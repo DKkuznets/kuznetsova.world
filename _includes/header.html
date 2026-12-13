@@ -1,0 +1,11 @@
+{% assign nav = page.nav | default: site.home_nav %}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ page.home | default: 'index.html' }}">{{ site.data.contacts.name }}</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <nav class="site-nav">
+      {% for item in nav %}<a href="{{ item.url }}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

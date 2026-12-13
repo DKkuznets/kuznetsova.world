@@ -1,0 +1,17 @@
+{% assign s = site.data.research.supervision %}
+<section id="supervision" class="alt">
+  <div class="wrap narrow">
+    <h2>{{ s.title }}</h2>
+    <div class="prose">{{ s.text | markdownify }}</div>
+  </div>
+  <div class="wrap grid grid-2 people">
+    {% for p in s.people %}
+    <div class="person">
+      <img src="{{ p.photo }}" alt="{{ p.name }}" loading="lazy">
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.role }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="center btn-row"><a class="btn btn-outline" href="{{ site.data.contacts.reference_letter }}">Download reference letter</a></div>
+</section>

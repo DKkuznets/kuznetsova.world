@@ -1,0 +1,71 @@
+# Home page (index.html)
+# Text fields are Markdown.
+
+hero:
+  title: Daria Kuznetsova
+  subtitle: Sustainability and nature manager and researcher
+about:
+  title: About me
+  photo: img/daria.jpg
+  text: |-
+    I'm a sustainability professional with 10 years of experience across NGOs, academia and the private sector. For the last 5 years, I specialize in designing and supporting corporate sustainability projects, with a focus on biodiversity, circular economy, e-waste management, and sustainable procurement.
+
+    With degrees in Geoecology and Global Environmental Issues, plus an MSc in Conservation from UCL, I bring both strong academic training and real-world expertise.
+
+    I’m trusted to handle complex sustainability challenges with a scientifically grounded, precise, and reliable approach — all while keeping collaboration friendly and consistent.
+services:
+  title: How I can help
+  intro: |-
+    I offer a full range of sustainability solutions —<br>from idea to implementation and impact assessment. You can choose a single element or embark on the entire journey with me.
+  items:
+    - title: Sustainability research
+      text: |-
+        Benchmarking peers, analyzing market trends, and conducting sustainability assessments tailored to your organization’s needs to support informed decision-making.
+    - title: Business processes analysis
+      text: |-
+        I will assess the current state of your selected business processes through stakeholder interviews and document reviews. Then, I’ll map out your existing workflows and identify opportunities for improving sustainability and efficiency.
+    - title: Sustainability guidelines and recommendations
+      text: |-
+        Receive tailored, actionable solutions to enhance your sustainability performance, aligned with your desired scope and budget.
+    - title: Internal and external sustainability documents
+      text: |-
+        Strengthen your ESG ambitions with clear, impactful internal and external documents. I revise or create from scratch a wide range of sustainability materials, including strategies, roadmaps, regulatory documents, and external communications.
+    - title: Impact assessment
+      text: |-
+        Evaluate the social and environmental outcomes of your CSR and ESG initiatives using established, reliable methodologies.
+    - title: Support along the way
+      text: |-
+        I’m happy to support the implementation of your sustainability projects — from stakeholder engagement to supplier management and results presentation.
+cases:
+  title: Case studies
+  intro: |-
+    Tap on the blocks below to dive into some case studies and get a feel for the problems I tackle and how I work
+approach:
+  title: My Approach
+  intro: |-
+    I combine top-quality expertise and precision with flexibility, support, and a people-first mindset to deliver solutions you can trust.
+  items:
+    - title: Quality
+      text: |-
+        Alumna of top-10 global university and trained by leading consultants and academics, I strive for impeccable quality in everything I do
+      icon: img/star_hand_quality_guarantee.svg
+    - title: Experience
+      text: |-
+        5 years in sustainability consulting<br>10 years in the environmental field<br>30+ happy clients and partners
+      icon: img/watch_clock_time.svg
+    - title: Support
+      text: |-
+        I understand the challenges you face and am here to support you throughout your sustainability journey
+      icon: img/hands_partnership.svg
+    - title: Science-based
+      text: |-
+        You can expect academic rigor, cutting-edge solutions, and close attention to detail when working with me
+      icon: img/magnifier_search_explore.svg
+    - title: Flexibility
+      text: |-
+        I offer tailored solutions based on your goals and constraints, always adapting to desired scope and complexity
+      icon: img/puzzle_game.svg
+    - title: "People-First & Results-Oriented"
+      text: |-
+        I build respectful, results-driven relationships — many of my past collaborators remain trusted partners to this day
+      icon: img/group_team_couple.svg

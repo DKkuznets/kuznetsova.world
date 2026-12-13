@@ -1,0 +1,9 @@
+<div class="wrap grid grid-{{ include.columns | default: 3 }} {{ include.class }}">
+  {% for item in include.items %}
+  <div class="feature">
+    <img src="{{ item.icon }}" alt="" loading="lazy">
+    <h3>{{ item.title }}</h3>
+    <p>{% include md-inline.html text=item.text %}</p>
+  </div>
+  {% endfor %}
+</div>

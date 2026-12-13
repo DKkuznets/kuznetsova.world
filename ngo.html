@@ -1,0 +1,52 @@
+---
+# PhD research page for charities.
+# Texts: _data/research_ngo.yml + shared blocks in _data/research.yml
+home: ngo.html
+nav:
+  - { title: Support my work, url: "#support" }
+  - { title: Research, url: "#research" }
+  - { title: Supervision, url: "#supervision" }
+  - { title: My expertise, url: "#expertise" }
+  - { title: Feedback, url: "#feedback" }
+  - { title: Contacts, url: "#contacts" }
+title: "Support a PhD research at Oxford: Biodiversity risks in the supply chains"
+description: Help fund a PhD research at Oxford Biology Department on biodiversity risks in corporate supply chains.
+cta: If you consider supporting my research, please get in touch – I will be happy to answer your questions. Contact me via contacts section or simply book a call using a button below. I am looking forward to hearing from you.
+---
+{% assign r = site.data.research %}{% assign n = site.data.research_ngo %}
+{% include hero.html eyebrow=r.hero.eyebrow title=r.hero.title small=true button_text="Support my work" button_url="#support" %}
+
+<section id="support">
+  <div class="wrap narrow">
+    <h2>{{ n.support.title }}</h2>
+    <div class="prose">{{ n.support.text | markdownify }}</div>
+  </div>
+  {% include icon-grid.html items=n.support.items columns=4 class="focus" %}
+</section>
+
+<section id="research" class="alt">
+  <div class="wrap narrow">
+    <h2>{{ n.about.title }}</h2>
+    <div class="prose">{{ n.about.text | markdownify }}</div>
+  </div>
+  <div class="wrap">
+    <div class="grid grid-4 photo-grid">
+      {% for p in n.about.photos %}<img src="{{ p }}" alt="" loading="lazy">{% endfor %}
+    </div>
+    <p class="photo-credit">{% include md-inline.html text=n.about.photo_credit %}</p>
+  </div>
+  <div class="wrap narrow"><p class="highlight">{% include md-inline.html text=n.about.highlight %}</p></div>
+</section>
+
+<section id="more">
+  <div class="wrap narrow">
+    <h2>{{ n.more_info.title }}</h2>
+    <p class="lead">{{ n.more_info.intro }}</p>
+    {% include accordion.html items=r.rationale title_key="title_ngo" %}
+    <div class="center btn-row"><a class="btn btn-outline" href="{{ site.data.contacts.research_proposal }}">Download research proposal</a></div>
+  </div>
+</section>
+
+{% include supervision.html %}
+{% include expertise.html data=n.expertise %}
+{% include feedback.html %}

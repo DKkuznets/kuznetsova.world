@@ -1,0 +1,19 @@
+{% assign c = site.data.contacts %}
+<section class="cta">
+  <div class="wrap narrow center">
+    <p class="cta-text">{{ page.cta | default: site.cta_default }}</p>
+    <a class="btn" href="{{ c.calendly }}">Book a call</a>
+  </div>
+</section>
+<section class="contacts" id="contacts">
+  <div class="wrap center">
+    <h2>Contacts</h2>
+    <p class="lead">To contact me, use a convenient method</p>
+    <div class="socials">
+      <a href="{{ c.telegram }}" aria-label="Telegram">{% include icons/telegram.svg %}</a>
+      <a href="{{ c.linkedin }}" aria-label="LinkedIn">{% include icons/linkedin.svg %}</a>
+      <a href="mailto:{{ c.email }}" aria-label="Email">{% include icons/email.svg %}</a>
+    </div>
+    <p class="email"><a href="mailto:{{ c.email }}">{{ c.email }}</a></p>
+  </div>
+</section>
