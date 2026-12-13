@@ -49,3 +49,14 @@ bundle exec jekyll serve --livereload   # then open http://localhost:4000
 3. Settings → Pages → Custom domain → enter the domain, enable "Enforce HTTPS".
 
 Old Tilda URLs like `/case-bap` and `/ngo` keep working: GitHub Pages serves `case-bap.html` for them.
+
+## Favicon
+
+| File | Used by | Image |
+|---|---|---|
+| `favicon.ico` (16/32/48) | old browsers, services that fetch `/favicon.ico` | Evergreen tree from [Noto Emoji](https://github.com/googlefonts/noto-emoji), © Google, Apache License 2.0 |
+| `icons/icon.svg` | modern browsers | just the 🌲 character — each visitor's system draws its own emoji |
+| `icons/apple-touch-icon.png` (180) | iPhone/iPad home screen | Evergreen tree from [OpenMoji](https://openmoji.org), CC BY-SA 4.0 |
+| `icons/icon-192.png`, `icons/icon-512.png` | Android home screen, via `icons/manifest.webmanifest` | same OpenMoji tree |
+
+The OpenMoji-based PNGs are adaptations and are themselves licensed CC BY-SA 4.0.
